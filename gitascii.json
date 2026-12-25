@@ -11542,7 +11542,7 @@
         "showUptime": true,
         "valueColor": "#e6edf3",
         "headerColor": "#00ff88",
-        "showCommits": true,
+        "showCommits": false,
         "showCompany": false,
         "showTwitter": false,
         "showWebsite": false,
@@ -11555,7 +11555,10 @@
         "statsValColor": "#00ff88",
         "animationEasing": "ease-out",
         "animationDuration": 1500,
-        "animationPreviewKey": 7
+        "animationPreviewKey": 7,
+        "showStatus": false,
+        "showLocation": true,
+        "showStatsSection": false
       },
       "locked": false,
       "zIndex": 3,
@@ -11710,7 +11713,7 @@
   "templateId": "native_simple",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798238405042_csng0",
-    "updatedAt": "2026-12-25T22:40:06.894Z"
+    "revision": "rev_1798239921440_ckzf9",
+    "updatedAt": "2026-12-25T23:05:24.360Z"
   }
 }
